@@ -2,7 +2,7 @@
 
 Çalışanların teknik sorunlarını tek bir sayfadan bildirebildiği, talepleri **Microsoft Forms, Excel ve Power Automate** ile otomatik kaydeden ve önceliğe göre IT ekibine ileten bir destek portalı.
 
-![HTML](https://img.shields.io/badge/HTML-CSS-JS-e34f26) ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066ff) ![Microsoft Forms](https://img.shields.io/badge/Microsoft%20Forms-008272) ![Excel](https://img.shields.io/badge/Excel-217346)
+![HTML](https://img.shields.io/badge/HTML%20%7C%20CSS%20%7C%20JS-e34f26) ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066ff) ![Microsoft Forms](https://img.shields.io/badge/Microsoft%20Forms-008272) ![Excel](https://img.shields.io/badge/Excel-217346)
 
 ## Amaç
 
